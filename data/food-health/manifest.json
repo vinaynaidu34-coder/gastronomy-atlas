@@ -1,0 +1,36 @@
+{
+  "version": "0.2",
+  "assembled_at": "2026-12-10",
+  "source_project": "Gastronomy Atlas Lovable project",
+  "source_project_id": "82f3173f-59e5-44cf-bf38-55baf61decef",
+  "original_seed_data": {
+    "cities": 7,
+    "foods": 10,
+    "dietary_patterns": 6,
+    "epidemiology_observations": 6,
+    "medicinal_plant_profiles": 6,
+    "transformations": 22,
+    "citations": 30,
+    "source_modules": [
+      "types.ts",
+      "cities.ts",
+      "foods.ts",
+      "research.ts",
+      "citations.ts"
+    ]
+  },
+  "spice_science_starter": {
+    "spices": 12,
+    "compounds": 15,
+    "processing_methods": 8,
+    "evidence_records": 5
+  },
+  "integrity_notes": [
+    "Original Gastronomy Atlas TypeScript source modules are preserved verbatim under data/legacy/gastronomy-atlas/.",
+    "The 10-item food-health preview is an index only; complete food records remain in foods.ts.",
+    "Epidemiology observations include null/untranscribed values; do not treat missing values as zero.",
+    "Ayurvedic classifications remain pending until transcribed from named authoritative primary sources.",
+    "Spice records are starter records and have not all been independently verified.",
+    "Evidence categories describe study type and must not be mistaken for certainty or clinical effectiveness."
+  ]
+}
