@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Spice record",
+  "type": "object",
+  "required": [
+    "spice_id",
+    "common_name",
+    "scientific_name",
+    "family",
+    "plant_part",
+    "record_status"
+  ],
+  "properties": {
+    "spice_id": {
+      "type": "string"
+    },
+    "common_name": {
+      "type": "string"
+    },
+    "scientific_name": {
+      "type": "string"
+    },
+    "family": {
+      "type": "string"
+    },
+    "plant_part": {
+      "type": "string"
+    },
+    "key_compounds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "record_status": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    }
+  }
+}

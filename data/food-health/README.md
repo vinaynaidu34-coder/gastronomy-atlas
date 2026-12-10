@@ -1,0 +1,1 @@
+The complete Gastronomy Atlas seed research datasets are preserved in ../legacy/gastronomy-atlas/. This concise preview index supports the static test browser; consult the full TypeScript source records for detailed compounds, physiological mechanisms, contraindications, transformations, epidemiology, dietary patterns, plants, cities and citations.

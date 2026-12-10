@@ -1,0 +1,1 @@
+Consolidated data directory. food-health contains the previous Gastronomy Atlas seed data and preview index; legacy/gastronomy-atlas preserves the original TypeScript source modules; spices contains the new Indian-first spice science dataset. Unverified and pending fields remain explicitly marked.
