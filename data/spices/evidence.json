@@ -1,0 +1,57 @@
+[
+  {
+    "evidence_id": "EV-0001",
+    "spice_id": "IN-SP-001",
+    "topic": "Turmeric thermal processing",
+    "study_type": "Controlled laboratory processing study",
+    "finding": "Microwave heating, boiling and frying changed measured curcuminoid composition; results depend on process and time.",
+    "clinical_relevance": "Chemical composition/assay endpoints only; not a human health outcome.",
+    "evidence_grade": "E1-E2",
+    "limitations": "Protocol-specific; compare mass basis and analyte mass balance.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10453412/"
+  },
+  {
+    "evidence_id": "EV-0002",
+    "spice_id": "IN-SP-002",
+    "topic": "Piperine and drug interactions",
+    "study_type": "Review of human and animal interaction studies",
+    "finding": "Concentrated piperine can alter exposure to some medicines through metabolism and transport effects.",
+    "clinical_relevance": "Potential interaction risk, not generalized dietary benefit.",
+    "evidence_grade": "E5-E6 interaction evidence",
+    "limitations": "Supplement doses differ from culinary pepper exposure.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8467119/"
+  },
+  {
+    "evidence_id": "EV-0003",
+    "spice_id": "IN-SP-008",
+    "topic": "Glucosinolate processing",
+    "study_type": "Review",
+    "finding": "Tissue disruption enables myrosinase-mediated glucosinolate hydrolysis; cooking can inactivate plant myrosinase and change product formation.",
+    "clinical_relevance": "Mechanistic/processing evidence, not proof of disease prevention.",
+    "evidence_grade": "E2-E4",
+    "limitations": "Much evidence concerns cruciferous vegetables broadly; mustard-specific experiments remain needed.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4985713/"
+  },
+  {
+    "evidence_id": "EV-0004",
+    "spice_id": "IN-SP-007",
+    "topic": "Fenugreek seed processing",
+    "study_type": "Food composition experiment",
+    "finding": "Soaking, germination and roasting were evaluated for nutritional, antinutritional and antioxidant changes.",
+    "clinical_relevance": "Food composition endpoints, not clinical outcomes.",
+    "evidence_grade": "E1-E2",
+    "limitations": "Cultivar and protocol affect results.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4325032/"
+  },
+  {
+    "evidence_id": "EV-0005",
+    "spice_id": "MULTIPLE",
+    "topic": "Food matrix effects on spice phytochemicals",
+    "study_type": "Review",
+    "finding": "Lipids, proteins, fiber, processing and fermentation can alter stability, bioaccessibility and biological responses.",
+    "clinical_relevance": "Supports matrix-specific research design, not blanket health claims.",
+    "evidence_grade": "E2-E6 varies by outcome",
+    "limitations": "Selected spices/matrices only; heterogeneous evidence.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13610026/"
+  }
+]

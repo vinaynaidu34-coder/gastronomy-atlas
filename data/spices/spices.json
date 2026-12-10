@@ -1,0 +1,375 @@
+[
+  {
+    "spice_id": "IN-SP-001",
+    "common_name": "Turmeric",
+    "sanskrit_name": "Haridra",
+    "scientific_name": "Curcuma longa L.",
+    "family": "Zingiberaceae",
+    "plant_part": "Rhizome",
+    "key_compounds": [
+      "curcumin",
+      "demethoxycurcumin",
+      "bisdemethoxycurcumin",
+      "ar-turmerone"
+    ],
+    "scientific_summary": "Curcuminoids and volatile turmerones; thermal processing changes measured composition; food matrix affects dispersion/bioaccessibility.",
+    "safety_notes": "Separate culinary turmeric from concentrated extracts; supplement-associated liver injury reports require review.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  },
+  {
+    "spice_id": "IN-SP-002",
+    "common_name": "Black pepper",
+    "sanskrit_name": "Maricha",
+    "scientific_name": "Piper nigrum L.",
+    "family": "Piperaceae",
+    "plant_part": "Dried fruit",
+    "key_compounds": [
+      "piperine",
+      "beta-caryophyllene",
+      "limonene",
+      "sabinene"
+    ],
+    "scientific_summary": "Piperine is a major pungent alkaloid affecting drug-metabolizing enzymes and transporters.",
+    "safety_notes": "Concentrated piperine can interact with medicines; not equivalent to culinary exposure.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  },
+  {
+    "spice_id": "IN-SP-003",
+    "common_name": "Ginger",
+    "sanskrit_name": "Ardraka / Shunthi",
+    "scientific_name": "Zingiber officinale Roscoe",
+    "family": "Zingiberaceae",
+    "plant_part": "Rhizome",
+    "key_compounds": [
+      "6-gingerol",
+      "8-gingerol",
+      "10-gingerol",
+      "6-shogaol",
+      "zingerone"
+    ],
+    "scientific_summary": "Gingerol, shogaol and zingerone vary with drying and heating; fresh and dried ginger are distinct.",
+    "safety_notes": "Assess dose, gastrointestinal tolerance and medication-specific interactions.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  },
+  {
+    "spice_id": "IN-SP-004",
+    "common_name": "Green cardamom",
+    "sanskrit_name": "Ela",
+    "scientific_name": "Elettaria cardamomum (L.) Maton",
+    "family": "Zingiberaceae",
+    "plant_part": "Fruit capsule and seeds",
+    "key_compounds": [
+      "1,8-cineole",
+      "alpha-terpinyl acetate",
+      "limonene",
+      "linalool"
+    ],
+    "scientific_summary": "Volatile aroma constituents are sensitive to grinding, storage and heating.",
+    "safety_notes": "Essential oil and extract exposures need separate safety review.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  },
+  {
+    "spice_id": "IN-SP-005",
+    "common_name": "Cumin",
+    "sanskrit_name": "Jiraka",
+    "scientific_name": "Cuminum cyminum L.",
+    "family": "Apiaceae",
+    "plant_part": "Dried fruit (culinary seed)",
+    "key_compounds": [
+      "cuminaldehyde",
+      "gamma-terpinene",
+      "beta-pinene",
+      "p-cymene"
+    ],
+    "scientific_summary": "Cuminaldehyde and volatile terpenes contribute to aroma; roasting and tempering affect release and loss.",
+    "safety_notes": "In-vitro antioxidant assays are not clinical proof.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  },
+  {
+    "spice_id": "IN-SP-006",
+    "common_name": "Coriander",
+    "sanskrit_name": "Dhanyaka",
+    "scientific_name": "Coriandrum sativum L.",
+    "family": "Apiaceae",
+    "plant_part": "Dried fruit; leaves separately used",
+    "key_compounds": [
+      "linalool",
+      "gamma-terpinene",
+      "geraniol",
+      "borneol",
+      "flavonoids"
+    ],
+    "scientific_summary": "Seed/fruit and leaf have different volatile profiles; plant part must be explicit.",
+    "safety_notes": "Do not compare leaf and fruit chemistry as interchangeable.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  },
+  {
+    "spice_id": "IN-SP-007",
+    "common_name": "Fenugreek",
+    "sanskrit_name": "Methi",
+    "scientific_name": "Trigonella foenum-graecum L.",
+    "family": "Fabaceae",
+    "plant_part": "Seed; leaves separately used",
+    "key_compounds": [
+      "trigonelline",
+      "steroidal saponins",
+      "4-hydroxyisoleucine",
+      "galactomannan",
+      "flavonoids"
+    ],
+    "scientific_summary": "Soaking, germination and roasting change nutritional, antinutritional and phytochemical measures.",
+    "safety_notes": "Glycemic claims, allergy, pregnancy and medication precautions need outcome-specific evidence.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  },
+  {
+    "spice_id": "IN-SP-008",
+    "common_name": "Indian mustard",
+    "sanskrit_name": "Sarshapa",
+    "scientific_name": "Brassica juncea (L.) Czern.",
+    "family": "Brassicaceae",
+    "plant_part": "Seed",
+    "key_compounds": [
+      "sinigrin",
+      "allyl isothiocyanate",
+      "glucosinolates",
+      "myrosinase"
+    ],
+    "scientific_summary": "Tissue disruption enables myrosinase hydrolysis; heating may inactivate enzyme and alter breakdown products.",
+    "safety_notes": "Species, cultivar, processing and breakdown products matter.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  },
+  {
+    "spice_id": "IN-SP-009",
+    "common_name": "Ceylon cinnamon",
+    "sanskrit_name": "Tvak",
+    "scientific_name": "Cinnamomum verum J.Presl",
+    "family": "Lauraceae",
+    "plant_part": "Inner bark",
+    "key_compounds": [
+      "trans-cinnamaldehyde",
+      "eugenol",
+      "procyanidins"
+    ],
+    "scientific_summary": "Cinnamaldehyde and polyphenols are studied; distinguish true cinnamon from cassia.",
+    "safety_notes": "Coumarin exposure differs by cinnamon species; identify species.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  },
+  {
+    "spice_id": "IN-SP-010",
+    "common_name": "Clove",
+    "sanskrit_name": "Lavanga",
+    "scientific_name": "Syzygium aromaticum (L.) Merr. & L.M.Perry",
+    "family": "Myrtaceae",
+    "plant_part": "Flower bud",
+    "key_compounds": [
+      "eugenol",
+      "beta-caryophyllene",
+      "eugenyl acetate"
+    ],
+    "scientific_summary": "Eugenol-rich volatile oil defines aroma; grinding, storage and heat affect retention.",
+    "safety_notes": "Concentrated clove oil/eugenol is not equivalent to culinary use and can be toxic at high exposure.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  },
+  {
+    "spice_id": "IN-SP-011",
+    "common_name": "Asafoetida",
+    "sanskrit_name": "Hingu",
+    "scientific_name": "Ferula assa-foetida L. and related Ferula taxa",
+    "family": "Apiaceae",
+    "plant_part": "Dried oleo-gum-resin",
+    "key_compounds": [
+      "organosulfur compounds",
+      "sesquiterpene coumarins",
+      "volatile terpenes"
+    ],
+    "scientific_summary": "Resin chemistry varies by species, origin and commercial processing; heating changes sulfurous volatiles.",
+    "safety_notes": "Commercial powders may contain wheat flour or other carriers; check allergens.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  },
+  {
+    "spice_id": "IN-SP-012",
+    "common_name": "Curry leaf",
+    "sanskrit_name": "Surabhinimba (regional names vary)",
+    "scientific_name": "Bergera koenigii L. (syn. Murraya koenigii)",
+    "family": "Rutaceae",
+    "plant_part": "Leaf",
+    "key_compounds": [
+      "carbazole alkaloids",
+      "mahanimbine",
+      "koenimbine",
+      "volatile terpenes",
+      "phenolics"
+    ],
+    "scientific_summary": "Leaf chemistry includes carbazole alkaloids and volatile constituents; fresh/dried status and tempering matter.",
+    "safety_notes": "Separate food-level use from extracts and isolated alkaloids.",
+    "forms": [
+      "whole",
+      "ground",
+      "cooked where applicable"
+    ],
+    "ayurveda": {
+      "rasa": null,
+      "guna": null,
+      "virya": null,
+      "vipaka": null,
+      "dosha_notes": null,
+      "verification_status": "pending named primary-source transcription"
+    },
+    "record_status": "starter_record; not independently verified",
+    "sources": []
+  }
+]

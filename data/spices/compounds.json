@@ -1,0 +1,184 @@
+[
+  {
+    "compound_id": "CMP-0001",
+    "name": "Curcumin",
+    "formula": "C21H20O6",
+    "molecular_weight_g_mol": 368.4,
+    "chemical_class": "Diarylheptanoid polyphenol",
+    "spice_links": [
+      "IN-SP-001"
+    ],
+    "notes": "Low aqueous solubility; stability depends on pH, light, heat and matrix.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0002",
+    "name": "Demethoxycurcumin",
+    "formula": null,
+    "molecular_weight_g_mol": null,
+    "chemical_class": "Curcuminoid",
+    "spice_links": [
+      "IN-SP-001"
+    ],
+    "notes": "Quantify separately from curcumin.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0003",
+    "name": "Bisdemethoxycurcumin",
+    "formula": null,
+    "molecular_weight_g_mol": null,
+    "chemical_class": "Curcuminoid",
+    "spice_links": [
+      "IN-SP-001"
+    ],
+    "notes": "Quantify separately from curcumin.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0004",
+    "name": "Piperine",
+    "formula": "C17H19NO3",
+    "molecular_weight_g_mol": 285.34,
+    "chemical_class": "Piperidine alkaloid",
+    "spice_links": [
+      "IN-SP-002"
+    ],
+    "notes": "Can affect drug-metabolizing enzymes and transporters.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0005",
+    "name": "6-Gingerol",
+    "formula": "C17H26O4",
+    "molecular_weight_g_mol": 294.39,
+    "chemical_class": "Phenolic ketone",
+    "spice_links": [
+      "IN-SP-003"
+    ],
+    "notes": "Processing shifts gingerol/shogaol/zingerone profile.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0006",
+    "name": "6-Shogaol",
+    "formula": "C17H24O3",
+    "molecular_weight_g_mol": 276.37,
+    "chemical_class": "Phenolic ketone",
+    "spice_links": [
+      "IN-SP-003"
+    ],
+    "notes": "Associated with dehydration transformations of gingerols.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0007",
+    "name": "Cuminaldehyde",
+    "formula": "C10H12O",
+    "molecular_weight_g_mol": 148.2,
+    "chemical_class": "Aromatic aldehyde",
+    "spice_links": [
+      "IN-SP-005"
+    ],
+    "notes": "Major cumin aroma constituent; volatile and process-sensitive.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0008",
+    "name": "Linalool",
+    "formula": "C10H18O",
+    "molecular_weight_g_mol": 154.25,
+    "chemical_class": "Monoterpene alcohol",
+    "spice_links": [
+      "IN-SP-006",
+      "IN-SP-004"
+    ],
+    "notes": "Important volatile in coriander fruit and cardamom oils.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0009",
+    "name": "Trigonelline",
+    "formula": "C7H7NO2",
+    "molecular_weight_g_mol": 137.14,
+    "chemical_class": "Pyridine alkaloid",
+    "spice_links": [
+      "IN-SP-007"
+    ],
+    "notes": "Fenugreek constituent; varies with cultivar and processing.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0010",
+    "name": "Sinigrin",
+    "formula": "C10H16KNO9S2",
+    "molecular_weight_g_mol": 397.46,
+    "chemical_class": "Glucosinolate",
+    "spice_links": [
+      "IN-SP-008"
+    ],
+    "notes": "Myrosinase hydrolysis yields allyl isothiocyanate and other products.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0011",
+    "name": "Allyl isothiocyanate",
+    "formula": "C4H5NS",
+    "molecular_weight_g_mol": 99.15,
+    "chemical_class": "Isothiocyanate",
+    "spice_links": [
+      "IN-SP-008"
+    ],
+    "notes": "Pungent mustard breakdown product; volatile and reactive.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0012",
+    "name": "trans-Cinnamaldehyde",
+    "formula": "C9H8O",
+    "molecular_weight_g_mol": 132.16,
+    "chemical_class": "Phenylpropanoid aldehyde",
+    "spice_links": [
+      "IN-SP-009"
+    ],
+    "notes": "Major cinnamon volatile; species and processing influence levels.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0013",
+    "name": "Eugenol",
+    "formula": "C10H12O2",
+    "molecular_weight_g_mol": 164.2,
+    "chemical_class": "Phenylpropanoid",
+    "spice_links": [
+      "IN-SP-010",
+      "IN-SP-009"
+    ],
+    "notes": "Major clove volatile; concentrated exposure needs safety assessment.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0014",
+    "name": "Alpha-terpinyl acetate",
+    "formula": "C12H20O2",
+    "molecular_weight_g_mol": 196.29,
+    "chemical_class": "Monoterpene ester",
+    "spice_links": [
+      "IN-SP-004"
+    ],
+    "notes": "Important cardamom volatile; sensitive to storage and thermal loss.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  },
+  {
+    "compound_id": "CMP-0015",
+    "name": "Mahanimbine",
+    "formula": null,
+    "molecular_weight_g_mol": null,
+    "chemical_class": "Carbazole alkaloid",
+    "spice_links": [
+      "IN-SP-012"
+    ],
+    "notes": "Quantitative/structural record needs primary analytical citation.",
+    "identifiers_status": "verify against PubChem and primary analytical literature"
+  }
+]

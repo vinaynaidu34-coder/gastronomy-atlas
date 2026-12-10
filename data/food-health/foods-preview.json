@@ -1,0 +1,72 @@
+[
+  {
+    "id": "olive-oil",
+    "name": "Extra-virgin olive oil",
+    "category": "Fat",
+    "focus": "MUFA substitution, phenolics, oxidation stability",
+    "evidence": "PREDIMED whole-diet evidence; effect cannot be attributed to oil alone."
+  },
+  {
+    "id": "lentils",
+    "name": "Lentils",
+    "category": "Legume",
+    "focus": "Fiber, resistant starch, phytate, non-heme iron",
+    "evidence": "Glycemic response, fiber and mineral bioavailability research."
+  },
+  {
+    "id": "rice",
+    "name": "Rice (white and parboiled)",
+    "category": "Grain",
+    "focus": "Starch gelatinization, retrogradation, resistant starch, arsenic",
+    "evidence": "Processing and glycemic response; food-safety context."
+  },
+  {
+    "id": "maize-nixtamal",
+    "name": "Nixtamalized maize",
+    "category": "Grain",
+    "focus": "Alkaline processing, niacin availability, calcium",
+    "evidence": "Historical/ecological and food chemistry evidence."
+  },
+  {
+    "id": "turmeric",
+    "name": "Turmeric (culinary)",
+    "category": "Spice",
+    "focus": "Curcuminoids, low oral bioavailability, supplement safety",
+    "evidence": "Human evidence mixed; culinary doses differ from supplements."
+  },
+  {
+    "id": "fermented-veg",
+    "name": "Fermented vegetables",
+    "category": "Fermented",
+    "focus": "Lactic acid fermentation, microbiome, sodium",
+    "evidence": "Small human intervention trial plus food microbiology."
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "category": "Vegetable",
+    "focus": "Lycopene release, heat + fat, vitamin C loss",
+    "evidence": "Human bioavailability study of tomato paste."
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "category": "Allium",
+    "focus": "Alliinase activation, allicin and sulfur compounds",
+    "evidence": "Supplement trials mixed; processing chemistry well characterized."
+  },
+  {
+    "id": "oily-fish",
+    "name": "Oily fish",
+    "category": "Seafood",
+    "focus": "EPA/DHA, oxidation, mercury and food safety",
+    "evidence": "Food intake and supplement evidence distinguished."
+  },
+  {
+    "id": "leafy-greens",
+    "name": "Dark leafy greens",
+    "category": "Vegetable",
+    "focus": "Vitamin K, nitrate, oxalate and cooking losses",
+    "evidence": "Nutrient and preparation-specific evidence."
+  }
+]

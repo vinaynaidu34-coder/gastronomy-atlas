@@ -1,0 +1,144 @@
+[
+  {
+    "process_id": "PROC-001",
+    "name": "Dry roasting / toasting",
+    "variables": [
+      "temperature",
+      "time",
+      "particle size",
+      "moisture",
+      "pan material"
+    ],
+    "mechanisms": [
+      "volatile release/loss",
+      "thermal degradation",
+      "non-enzymatic browning where substrates permit",
+      "moisture reduction"
+    ],
+    "measurement_plan": "GC-MS volatiles, HPLC/LC-MS nonvolatile markers, mass balance; water loss can concentrate analytes per gram."
+  },
+  {
+    "process_id": "PROC-002",
+    "name": "Oil tempering / tadka",
+    "variables": [
+      "oil type",
+      "oil temperature",
+      "time",
+      "particle size",
+      "sequence"
+    ],
+    "mechanisms": [
+      "lipophilic partitioning",
+      "volatile release",
+      "thermal conversion",
+      "oxidation"
+    ],
+    "measurement_plan": "Analyze oil and solids; extraction does not automatically improve human bioavailability."
+  },
+  {
+    "process_id": "PROC-003",
+    "name": "Grinding / crushing",
+    "variables": [
+      "particle size",
+      "time after grinding",
+      "temperature rise",
+      "oxygen/light"
+    ],
+    "mechanisms": [
+      "cell disruption",
+      "enzyme-substrate contact",
+      "surface area increase",
+      "volatile loss/oxidation"
+    ],
+    "measurement_plan": "Record particle size and time since grinding."
+  },
+  {
+    "process_id": "PROC-004",
+    "name": "Boiling / simmering",
+    "variables": [
+      "temperature",
+      "time",
+      "water ratio",
+      "pH",
+      "lid status"
+    ],
+    "mechanisms": [
+      "aqueous extraction",
+      "hydrolysis",
+      "thermal degradation",
+      "leaching into liquid"
+    ],
+    "measurement_plan": "Analyze whole dish including cooking liquid."
+  },
+  {
+    "process_id": "PROC-005",
+    "name": "Fermentation",
+    "variables": [
+      "microbial culture",
+      "temperature",
+      "time",
+      "salt",
+      "pH",
+      "oxygen"
+    ],
+    "mechanisms": [
+      "microbial biotransformation",
+      "enzyme hydrolysis",
+      "organic acid formation",
+      "matrix restructuring"
+    ],
+    "measurement_plan": "Microbe/matrix-specific; include pathogen and biogenic-amine controls."
+  },
+  {
+    "process_id": "PROC-006",
+    "name": "Soaking / germination",
+    "variables": [
+      "water ratio",
+      "time",
+      "temperature",
+      "seed viability"
+    ],
+    "mechanisms": [
+      "hydration",
+      "leaching",
+      "endogenous enzyme activation",
+      "antinutrient changes"
+    ],
+    "measurement_plan": "Effects differ by analyte; sprout microbial safety essential."
+  },
+  {
+    "process_id": "PROC-007",
+    "name": "Acidification / pickling",
+    "variables": [
+      "pH",
+      "acid type",
+      "salt",
+      "time",
+      "temperature",
+      "culture"
+    ],
+    "mechanisms": [
+      "pH-dependent stability",
+      "acid extraction",
+      "fermentation",
+      "preservation"
+    ],
+    "measurement_plan": "Validate pH and microbial controls; do not assume acid improves extraction."
+  },
+  {
+    "process_id": "PROC-008",
+    "name": "Steaming",
+    "variables": [
+      "steam temperature",
+      "time",
+      "particle size",
+      "pressure"
+    ],
+    "mechanisms": [
+      "heat transfer",
+      "enzyme inactivation",
+      "sometimes less leaching than immersion"
+    ],
+    "measurement_plan": "Measure analyte retention and enzyme activity for each botanical."
+  }
+]
